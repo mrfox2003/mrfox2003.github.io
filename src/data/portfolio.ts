@@ -121,9 +121,21 @@ export const portfolioData: PortfolioData = {
   },
   experiences: [
     {
+      role: "Robotics Trainer & E-Learning Content Developer",
+      company: "Kitspire Pvt Ltd",
+      period: "Jul 2026 - Present",
+      type: "Employment",
+      achievements: [
+        "Researching and developing new STEM projects as part of the R&D team.",
+        "Designing and developing comprehensive e-learning content for robotics and tech courses.",
+        "Conducting training sessions in robotics, electronics, and STEM concepts."
+      ],
+      location: "Ernakulam, Kerala, India"
+    },
+    {
       role: "Production Associate",
       company: "Schneider Electric India Private Limited",
-      period: "May 2026 - Present",
+      period: "May 2026 - June 2026",
       type: "Employment",
       achievements: [
         "Collaborating with production teams to ensure high-quality manufacturing of electrical systems.",
@@ -140,7 +152,7 @@ export const portfolioData: PortfolioData = {
         "Led 15+ technical events, driving a 40% increase in student participation.",
         "Managed chapter operations and technical workshops."
       ],
-      location: "Idukki"
+      location: "Idukki, Kerala, India"
     },
     {
       role: "Custom ROM Developer",
@@ -162,7 +174,7 @@ export const portfolioData: PortfolioData = {
         "Installed and tested 15+ solar systems in homes and businesses.",
         "Achieved 98% first-time fix rate on inverter and battery setups."
       ],
-      location: "Kollam"
+      location: "Kollam, Kerala, India"
     },
     {
       role: "Industrial Training",
@@ -173,7 +185,7 @@ export const portfolioData: PortfolioData = {
         "One week training in substation monitoring, transmission lines, and fault handling.",
         "Observed load management and relay operations at 110kV substation."
       ],
-      location: "Koorkkenchery"
+      location: "Koorkkenchery, Thrissur, Kerala, India"
     }
   ],
   projects: [
