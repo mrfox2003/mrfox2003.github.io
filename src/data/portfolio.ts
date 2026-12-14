@@ -66,7 +66,7 @@ export const portfolioData: PortfolioData = {
     displayName: "NIRANJAN.BR",
     username: "mrfox2003",
     headline: "Engineer | Educator | Open Source Developer",
-    summary: "Electrical and Electronics Engineering graduate with hands-on experience in electrical systems, hardware prototyping, and system integration. Passionate about electric vehicle technologies, motor systems, and efficient energy transfer, with a strong commitment to open-source culture.",
+    summary: "Robotics trainer and R&D engineer with hands-on experience in building robotics and hardware prototypes, developing automation tools, and creating e-learning content. Passionate about electric vehicle technologies, motor systems and power electronics, with a strong commitment to open-source culture.",
     email: "niranjankannan2003@gmail.com",
     stats: [
       { value: "Electric", label: "EV & Power Systems" },
