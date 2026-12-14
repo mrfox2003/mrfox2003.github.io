@@ -103,7 +103,11 @@ export const portfolioData: PortfolioData = {
     categories: [
       {
         title: "Engineering Tools",
-        skills: ["AutoCAD", "MATLAB", "KiCad", "Embedded Systems", "Circuit Design"]
+        skills: ["AutoCAD", "MATLAB", "KiCad", "Fusion 360", "Articulate", "VS Code", "Embedded Systems", "Circuit Design", "Troubleshooting"]
+      },
+      {
+        title: "EV & Power Systems",
+        skills: ["Motor Control", "On-grid Solar PV", "Battery Management Systems", "EV Charging", "Power Electronics"]
       },
       {
         title: "Programming",
@@ -116,6 +120,10 @@ export const portfolioData: PortfolioData = {
       {
         title: "Languages",
         skills: ["English", "Malayalam"]
+      },
+      {
+        title: "Professional Skills",
+        skills: ["Leadership", "Team Management", "Communication", "Coordination"]
       }
     ]
   },
