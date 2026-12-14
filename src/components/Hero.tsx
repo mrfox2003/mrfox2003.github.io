@@ -89,9 +89,8 @@ export const Hero = () => {
               <div className="space-y-1">
                 <p className="text-white/60"><span className="text-brand-green">$</span> cat profile.json</p>
                 <p className="text-brand-peach">{"{"}</p>
-                <p className="pl-4">"identity": <span className="text-brand-green">"EEE &amp; Kernel Builder"</span>,</p>
-                <p className="pl-4">"focus": [<span className="text-brand-violet">"EV Tech"</span>, <span className="text-brand-violet">"Open Source"</span>],</p>
-                <p className="pl-4">"leadership": <span className="text-brand-green">"IEEE RAS SBC Chair , FOSS Cell Ambassador"</span></p>
+                <p className="pl-4">"identity": <span className="text-brand-green">"Electrical &amp; Electronics Engineer · Robotics &amp; R&amp;D · Kernel Developer · E-Learning Content Developer"</span>,</p>
+                <p className="pl-4">"focus": [<span className="text-brand-violet">"EV &amp; Power"</span>, <span className="text-brand-violet">"Robotics"</span>, <span className="text-brand-violet">"Embedded"</span>, <span className="text-brand-violet">"Linux &amp; Android"</span>, <span className="text-brand-violet">"STEM Education"</span>],</p>
                 <p className="text-brand-peach">{"}"}</p>
               </div>
             </div>
