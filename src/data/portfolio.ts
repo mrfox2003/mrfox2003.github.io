@@ -69,10 +69,10 @@ export const portfolioData: PortfolioData = {
     summary: "Electrical and Electronics Engineering graduate with hands-on experience in electrical systems, hardware prototyping, and system integration. Passionate about electric vehicle technologies, motor systems, and efficient energy transfer, with a strong commitment to open-source culture.",
     email: "niranjankannan2003@gmail.com",
     stats: [
-      { value: "100+", label: "OTA Builds" },
-      { value: "1000+", label: "Downloads" },
-      { value: "15+", label: "Technical Events" },
-      { value: "40%", label: "Participation Growth" }
+      { value: "Electric", label: "EV & Power Systems" },
+      { value: "Firmware", label: "Embedded & Robotics" },
+      { value: "Kernel", label: "Linux & Android" },
+      { value: "5+", label: "Years in Open Source" }
     ]
   },
   about: {
