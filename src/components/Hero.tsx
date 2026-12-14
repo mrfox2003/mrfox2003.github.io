@@ -29,9 +29,22 @@ export const Hero = () => {
             Hi, I'm <span className="text-brand-green font-sans">{name}</span>
           </h1>
 
-          <p className="hero-reveal text-lg md:text-xl font-bold text-brand-violet mb-6">
-            {headline}
-          </p>
+          <div className="hero-reveal flex flex-wrap items-center gap-2 mb-6">
+            {headline.split('|').map((title, i) => (
+              <span
+                key={i}
+                className={`whitespace-nowrap text-sm md:text-base font-bold px-3.5 py-1.5 rounded-full border ${
+                  [
+                    'bg-brand-violet/10 text-brand-violet border-brand-violet/20',
+                    'bg-brand-green/10 text-brand-green border-brand-green/20',
+                    'bg-white text-brand-navy border-brand-navy/20',
+                  ][i] ?? 'bg-white text-brand-navy border-brand-navy/20'
+                }`}
+              >
+                {title.trim()}
+              </span>
+            ))}
+          </div>
 
           <p className="hero-reveal text-[15px] md:text-[16px] leading-[1.6] text-brand-text-secondary mb-8 max-w-xl">
             {summary}

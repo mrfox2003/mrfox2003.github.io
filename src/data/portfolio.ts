@@ -65,7 +65,7 @@ export const portfolioData: PortfolioData = {
     name: "Niranjan BR",
     displayName: "NIRANJAN.BR",
     username: "mrfox2003",
-    headline: "Electrical & Electronics Engineer | Custom ROM & Kernel Developer",
+    headline: "Engineer | Educator | Open Source Developer",
     summary: "Electrical and Electronics Engineering graduate with hands-on experience in electrical systems, hardware prototyping, and system integration. Passionate about electric vehicle technologies, motor systems, and efficient energy transfer, with a strong commitment to open-source culture.",
     email: "niranjankannan2003@gmail.com",
     stats: [
