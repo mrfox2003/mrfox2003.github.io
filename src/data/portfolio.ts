@@ -8,6 +8,7 @@ export interface Project {
   tags: string[];
   githubUrl?: string;
   liveUrl?: string;
+  liveLabel?: string;
   image?: string;
 }
 
@@ -197,6 +198,17 @@ export const portfolioData: PortfolioData = {
     }
   ],
   projects: [
+    {
+      id: "texsmith",
+      title: "TeXsmith",
+      category: "Software",
+      description: "Offline LaTeX studio for Windows & Linux with CodeMirror 6, local PDF.js preview, bidirectional SyncTeX, a built-in dependency manager, and signed OTA auto-updates.",
+      tags: ["Tauri", "Rust", "Node.js", "LaTeX"],
+      image: "/projects/texsmith.png",
+      githubUrl: "https://github.com/mrfox2003/texsmith",
+      liveUrl: "https://github.com/mrfox2003/texsmith/releases/latest",
+      liveLabel: "Download"
+    },
     {
       id: "wireless-ev-charging",
       title: "Dynamic Wireless EV Charging",

@@ -98,7 +98,7 @@ export const Projects = () => {
                   {project.liveUrl && (
                     <a href={project.liveUrl} target="_blank" rel="noopener noreferrer">
                       <Button variant="secondary" className="flex items-center gap-2 text-[12px] py-2 px-4">
-                        View Demo
+                        {project.liveLabel || 'View Demo'}
                         <ExternalLink className="w-3.5 h-3.5" />
                       </Button>
                     </a>
